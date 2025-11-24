@@ -1,0 +1,11 @@
+aiogram==3.18.0
+PyJWT==2.10.1
+aiohttp==3.11.14
+pip==23.2.1
+attrs==25.3.0
+wheel==0.41.2
+cryptography==44.0.2
+setuptools==68.2.0
+typing_extensions==4.12.2
+python-dotenv==1.0.1
+asyncpg
